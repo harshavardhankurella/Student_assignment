@@ -1,0 +1,153 @@
+{
+  "students": {
+    "harshkurellaa182005@gmail.com": {
+      "salt": "5d73a832831b3d8290702cb5fae49d47",
+      "hash": "d88f979b6bef996551f598e62dc4209d3e8305084a0bedfa524b80b718db790a727fbabc40ad694978d715110b1e955b9052845461925e45df3d4e06d11dedf0",
+      "profile": {
+        "firstName": "harsha",
+        "surname": "kurella",
+        "dob": "2005-12-18",
+        "course": "Artificial Intelligence"
+      },
+      "joined": 1798608101679,
+      "lastLogin": 1798609967444
+    }
+  },
+  "papers": {
+    "harshkurellaa182005@gmail.com|2026-12-30": {
+      "email": "harshkurellaa182005@gmail.com",
+      "date": "2026-12-30",
+      "course": "Artificial Intelligence",
+      "signature": "0,2,5,6,8,9,11,12,14,15",
+      "questions": [
+        {
+          "text": "What is a heuristic?",
+          "options": [
+            "A hardware chip",
+            "A practical estimate that guides a search",
+            "A type of database",
+            "A sorting error"
+          ],
+          "answer": "A practical estimate that guides a search"
+        },
+        {
+          "text": "Which language is most widely used in AI today?",
+          "options": [
+            "XML",
+            "HTML",
+            "CSS",
+            "Python"
+          ],
+          "answer": "Python"
+        },
+        {
+          "text": "What is computer vision about?",
+          "options": [
+            "Understanding images and video",
+            "Improving monitor brightness",
+            "Designing spectacles",
+            "Compressing text"
+          ],
+          "answer": "Understanding images and video"
+        },
+        {
+          "text": "In reinforcement learning an agent learns from",
+          "options": [
+            "Only labelled photos",
+            "Screen size",
+            "Rewards and penalties",
+            "A fixed rule book"
+          ],
+          "answer": "Rewards and penalties"
+        },
+        {
+          "text": "What does the Turing Test check?",
+          "options": [
+            "Whether code has bugs",
+            "How fast a processor is",
+            "Whether a machine can converse like a human",
+            "How much memory a program uses"
+          ],
+          "answer": "Whether a machine can converse like a human"
+        },
+        {
+          "text": "What does NLP stand for?",
+          "options": [
+            "Network Layer Packet",
+            "Neural Link Protocol",
+            "Natural Language Processing",
+            "New Logic Program"
+          ],
+          "answer": "Natural Language Processing"
+        },
+        {
+          "text": "Which is an example of narrow AI?",
+          "options": [
+            "A calculator battery",
+            "A USB cable",
+            "A machine that can do every human task",
+            "A spam email filter"
+          ],
+          "answer": "A spam email filter"
+        },
+        {
+          "text": "An intelligent agent acts on its environment through",
+          "options": [
+            "Routers",
+            "Actuators",
+            "Sensors",
+            "Compilers"
+          ],
+          "answer": "Actuators"
+        },
+        {
+          "text": "Bias in an AI system often comes from",
+          "options": [
+            "The colour of the server",
+            "Short variable names",
+            "Using a keyboard",
+            "Unbalanced training data"
+          ],
+          "answer": "Unbalanced training data"
+        },
+        {
+          "text": "Breadth-first search uses which data structure?",
+          "options": [
+            "Queue",
+            "Binary heap only",
+            "Hash table only",
+            "Stack"
+          ],
+          "answer": "Queue"
+        }
+      ],
+      "submittedAt": 1798608168863,
+      "draft": [
+        "A hardware chip",
+        "XML",
+        "Understanding images and video",
+        "Only labelled photos",
+        "Whether code has bugs",
+        "Natural Language Processing",
+        "A machine that can do every human task",
+        "Sensors",
+        "The colour of the server",
+        "Hash table only"
+      ],
+      "chosen": [
+        "A hardware chip",
+        "XML",
+        "Understanding images and video",
+        "Only labelled photos",
+        "Whether code has bugs",
+        "Natural Language Processing",
+        "A machine that can do every human task",
+        "Sensors",
+        "The colour of the server",
+        "Hash table only"
+      ],
+      "score": 2
+    }
+  },
+  "alerts": []
+}
